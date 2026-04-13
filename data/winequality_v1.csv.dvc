@@ -1,0 +1,5 @@
+outs:
+- md5: c7db1ba2a3ced259a3eda7f34a4c9aa9
+  size: 41864
+  hash: md5
+  path: winequality_v1.csv
